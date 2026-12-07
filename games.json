@@ -1,41 +1,37 @@
 {
   "launcherVersion": "0.1.0",
-  "announcement": "¡Bienvenido a Zairo Launcher! Aquí encontrarás nuestros juegos y próximos lanzamientos.",
+  "announcement": "¡Nuevo lanzamiento disponible! Pip & Bite: Daycare Shift ya está en el catálogo.",
   "games": [
+    {
+      "id": "pip-bite-daycare-shift",
+      "title": "Pip & Bite: Daycare Shift",
+      "subtitle": "Alimenta a Pip. No intentes lastimarlo.",
+      "description": "Alimenta a Pip. No intentes lastimarlo. // Feed Pip. Don't try to hurt him. (Daycare Shift Demo). Disponible para Windows en itch.io por KaeloDev.",
+      "status": "available",
+      "version": "Demo",
+      "genre": "Terror / Indie",
+      "releaseDate": "2026",
+      "featured": true,
+      "cover": "https://img.itch.zone/aW1nLzMzNDM2MjQ5LmpwZw==/original/Szcju5.jpg",
+      "downloadUrl": "https://kaelodev.itch.io/pip-bite-daycare-shift",
+      "changelog": [
+        "Demo jugable disponible para Windows",
+        "Publicado en itch.io por KaeloDev"
+      ]
+    },
     {
       "id": "zairo-odyssey",
       "title": "Zairo Odyssey",
       "subtitle": "Aventura y acción en un mundo neón",
-      "description": "Explora ruinas cibernéticas, derrota guardianes y descubre los secretos de la red en nuestro primer título principal. Incluye modo historia y desafíos contrarreloj.",
-      "status": "available",
-      "version": "1.2.0",
+      "description": "Explora ruinas cibernéticas, derrota guardianes y descubre los secretos de la red en nuestro próximo título.",
+      "status": "coming_soon",
+      "version": null,
       "genre": "Acción / Aventura",
-      "releaseDate": "2026",
-      "featured": true,
+      "releaseDate": "Próximamente",
+      "featured": false,
       "cover": "assets/covers/odyssey.svg",
       "downloadUrl": "",
-      "changelog": [
-        "Nuevo nivel: Sector Cero",
-        "Mejoras de rendimiento y estabilidad",
-        "Corrección de errores en el menú de pausa"
-      ]
-    },
-    {
-      "id": "shadow-protocol",
-      "title": "Shadow Protocol",
-      "subtitle": "Sigilo táctico y supervivencia",
-      "description": "Infíltrate en instalaciones de alta seguridad usando sigilo, hackeo y reflejos rápidos. Cada misión tiene múltiples rutas para completar el objetivo.",
-      "status": "available",
-      "version": "0.9.4",
-      "genre": "Sigilo / Táctico",
-      "releaseDate": "2026",
-      "featured": false,
-      "cover": "assets/covers/shadow.svg",
-      "downloadUrl": "",
-      "changelog": [
-        "Beta abierta disponible",
-        "2 mapas nuevos agregados"
-      ]
+      "changelog": []
     },
     {
       "id": "nova-drift-x",
