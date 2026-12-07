@@ -1,51 +1,26 @@
 {
-  "launcherVersion": "0.1.0",
-  "announcement": "¡Nuevo lanzamiento disponible! Pip & Bite: Daycare Shift ya está en el catálogo.",
+  "launcherVersion": "1.0.0",
+  "announcement": "¡Pip & Bite: Daycare Shift v1.0.1 ya está disponible para descargar y jugar!",
   "games": [
     {
       "id": "pip-bite-daycare-shift",
       "title": "Pip & Bite: Daycare Shift",
+      "developer": "KaeloDev",
       "subtitle": "Alimenta a Pip. No intentes lastimarlo.",
-      "description": "Alimenta a Pip. No intentes lastimarlo. // Feed Pip. Don't try to hurt him. (Daycare Shift Demo). Disponible para Windows en itch.io por KaeloDev.",
+      "description": "Alimenta a Pip. No intentes lastimarlo. // Feed Pip. Don't try to hurt him. Sobrevive tu turno en la guardería y descubre qué pasa cuando Pip tiene hambre.",
       "status": "available",
       "version": "1.0.1",
       "genre": "Terror / Indie",
       "releaseDate": "2026",
       "featured": true,
       "cover": "https://img.itch.zone/aW1nLzMzNDM2MjQ5LmpwZw==/original/Szcju5.jpg",
+      "storeUrl": "https://kaelodev.itch.io/pip-bite-daycare-shift",
       "downloadUrl": "https://github.com/Zairoelpro/Z-Launcher/releases/download/pip-%26-bite/PIP.BITE.DAYCARE.SHIFT.Full.Release.V1.0.1.rar",
       "changelog": [
-        "Versión 1.0.1 disponible para descarga directa",
-        "Publicado por KaeloDev"
+        "Lanzamiento completo v1.0.1 disponible para descarga directa",
+        "Compatible con Windows x64",
+        "Desarrollado por KaeloDev"
       ]
-    },
-    {
-      "id": "zairo-odyssey",
-      "title": "Zairo Odyssey",
-      "subtitle": "Aventura y acción en un mundo neón",
-      "description": "Explora ruinas cibernéticas, derrota guardianes y descubre los secretos de la red en nuestro próximo título.",
-      "status": "coming_soon",
-      "version": null,
-      "genre": "Acción / Aventura",
-      "releaseDate": "Próximamente",
-      "featured": false,
-      "cover": "assets/covers/odyssey.svg",
-      "downloadUrl": "",
-      "changelog": []
-    },
-    {
-      "id": "nova-drift-x",
-      "title": "Nova Drift X",
-      "subtitle": "Carreras espaciales a máxima velocidad",
-      "description": "Compite en circuitos gravitacionales con naves personalizables. Proyecto actualmente en desarrollo por el equipo.",
-      "status": "coming_soon",
-      "version": null,
-      "genre": "Carreras / Sci-Fi",
-      "releaseDate": "Próximamente",
-      "featured": false,
-      "cover": "assets/covers/nova.svg",
-      "downloadUrl": "",
-      "changelog": []
     }
   ]
 }
